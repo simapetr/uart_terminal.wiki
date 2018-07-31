@@ -9,3 +9,14 @@ Supported function:
 - Control DTR, RTS and Tx(break) line
 - Read CTS, DSR, RING and RLSD
 - Load JavaScript
+
+## Screenshot
+
+_UART terminal_
+
+![](https://github.com/simapetr/uart_terminal/blob/master/docs/img/uart_terminal.jpg)
+
+_JavaScript aplication example_
+
+![](https://github.com/simapetr/uart_terminal/blob/master/docs/img/uart_terminal_javascript_example.jpg)
+
