@@ -28,9 +28,9 @@ Supported platforms:
 
 _UART terminal_
 
-![](https://github.com/simapetr/uart_terminal/blob/master/make/img/uart_terminal.jpg)
+![](https://simapetr.github.io/uart_terminal/docs/img/uart_terminal.jpg)
 
 _JavaScript aplication example_
 
-![](https://github.com/simapetr/uart_terminal/blob/master/make/img/uart_terminal_javascript_example.jpg)
+![](https://simapetr.github.io/uart_terminal/docs/img/uart_terminal_javascript_example.jpg)
 
