@@ -14,9 +14,9 @@ Supported function:
 
 _UART terminal_
 
-![](https://github.com/simapetr/uart_terminal/blob/master/docs/img/uart_terminal.jpg)
+![](https://github.com/simapetr/uart_terminal/blob/master/make/img/uart_terminal.jpg)
 
 _JavaScript aplication example_
 
-![](https://github.com/simapetr/uart_terminal/blob/master/docs/img/uart_terminal_javascript_example.jpg)
+![](https://github.com/simapetr/uart_terminal/blob/master/make/img/uart_terminal_javascript_example.jpg)
 
