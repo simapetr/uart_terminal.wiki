@@ -25,4 +25,6 @@
 
 ## Doxygen
 
-[Source code documentation](https://simapetr.github.io/uart_terminal/index.html)
+[Source doc](https://simapetr.github.io/uart_terminal/docs/uart_terminal_doc/html/index.html)
+
+[JS doc](https://simapetr.github.io/uart_terminal/docs/js_doc/html/index.html)
