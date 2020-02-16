@@ -1,6 +1,8 @@
-# uart_terminal
+# UART terminal
 
-This is windows terminl for UART communication with JavaScript support.
+## Introduction
+
+Windows terminal for UART communication with JavaScript (ECMA 5.1) support.
 
 Supported function:
 
@@ -9,6 +11,18 @@ Supported function:
 - Control DTR, RTS and Tx(break) line
 - Read CTS, DSR, RING and RLSD
 - Load JavaScript
+
+The project is based on:
+
+- wxWidget 3.0 GUI (https://github.com/wxWidgets/wxWidgets)
+- Jerry script ECMAScript 5.1 (https://github.com/jerryscript-project/jerryscript)
+- Windows file access
+
+## Platforms
+
+Supported platforms:
+
+- Windows 7, 8 and 10.
 
 ## Screenshot
 
