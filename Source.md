@@ -25,5 +25,4 @@
 
 ## Doxygen
 
-[Source code documentation](https://github.com/simapetr/uart_terminal/tree/master/make/doxygen/html/index.html)
-[JS documentation](https://github.com/simapetr/uart_terminal/tree/master/make/js/html/index.html)
+[Source code documentation](https://github.com/simapetr/uart_terminal/blob/master/index.html)
