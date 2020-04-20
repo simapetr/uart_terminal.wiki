@@ -30,6 +30,10 @@ _UART terminal_
 
 ![](https://simapetr.github.io/uart_terminal/docs/img/uart_terminal.jpg)
 
+_JavaScript editor_
+
+![](https://simapetr.github.io/uart_terminal/docs/img/uart_terminal_editor.jpg)
+
 _JavaScript aplication example_
 
 ![](https://simapetr.github.io/uart_terminal/docs/img/uart_terminal_javascript_example.jpg)
